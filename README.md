@@ -1,7 +1,7 @@
 # Deep-reinforcement-learning-based-panic-crowd-evacuation-simulation
 
 B. An, G. Zhang, F. Li, N. Song, H. Liu and D. Lu,
-"Deep reinforcement learning-based panic crowd evacuation simulation,"
+"Deep reinforcement learning-based panic crowd evacuation simulation (CCFC),"
 in *Proceedings of the 26th International Conference on Computer Supported Cooperative Work in Design (CSCWD)*,
 Rio de Janeiro, Brazil, 2023, pp. 673–678.
 doi: [10.1109/CSCWD57460.2023.10152718](https://doi.org/10.1109/CSCWD57460.2023.10152718)
